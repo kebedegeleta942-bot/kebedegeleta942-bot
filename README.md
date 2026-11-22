@@ -12,10 +12,8 @@ My goal is to turn ideas into reliable, user-focused applications while continuo
 - 🌍 **Interested in:** Technology, education, civic innovation, and solutions for Ethiopia.
 - 📚 **Always learning:** Software engineering principles, problem-solving, and scalable application design.
 
----
 
 ## 🛠️ Technologies & Tools
-
 ### Programming Languages
 ### Frontend Development
 ### Backend Development
@@ -65,10 +63,6 @@ An AI-powered learning assistant concept for Computer Science students in Ethiop
 \<p align="center">
 &#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=kebedegeleta942-bot&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=kebedegeleta942-bot\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Geleta's GitHub statistics" height="165" />
 &#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kebedegeleta942-bot&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kebedegeleta942-bot\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages" height="165" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=kebedegeleta942-bot&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=kebedegeleta942-bot\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
 \</p>
 
 ---
