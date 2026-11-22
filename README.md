@@ -17,37 +17,10 @@ My goal is to turn ideas into reliable, user-focused applications while continuo
 ## 🛠️ Technologies & Tools
 
 ### Programming Languages
-
-
-\
-
-
 ### Frontend Development
-
-
-
-\
-
-
 ### Backend Development
-
-
-\
-
-
 ### Databases & ORM
-
-\
-
-
 ### Development Tools & AI
-
-
-
-\
-
-
----
 
 ## 🚀 Featured Projects
 
@@ -105,7 +78,7 @@ An AI-powered learning assistant concept for Computer Science students in Ethiop
 I'm interested in connecting with developers, collaborating on meaningful projects, learning from the open-source community, and exploring opportunities in software development and AI.
 
 - **GitHub:** [@kebedegeleta942-bot](https://github.com/kebedegeleta942-bot)
-- **LinkedIn:**&#x20;
+- **LinkedIn:** https://www.linkedin.com/in/geleta-kebede-65b005352;
 - **Email:** kebedegeleta942\@gmail.com
 
 ---
