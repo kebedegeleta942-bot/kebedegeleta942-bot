@@ -77,13 +77,13 @@ I'm interested in connecting with developers, collaborating on meaningful projec
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Learn continuously. Build thoughtfully. Solve problems that matter."\</i>
-\</p>
+<p align="center">
+  <i>"Learn continuously. Build thoughtfully. Solve problems that matter."</i>
+</p>
 
-\<p align="center">
-&#x20; ⭐ If you find my projects interesting, feel free to explore my repositories and share your feedback!
-\</p>
+<p align="center">
+  ⭐ If you find my projects interesting, feel free to explore my repositories and share your feedback. I'd love to hear your thoughts!
+</p>
 ## Hi there 👋
 
 <!--
