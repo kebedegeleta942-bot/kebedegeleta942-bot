@@ -12,13 +12,16 @@ My goal is to turn ideas into reliable, user-focused applications while continuo
 - 🌍 **Interested in:** Technology, education, civic innovation, and solutions for Ethiopia.
 - 📚 **Always learning:** Software engineering principles, problem-solving, and scalable application design.
 
+---
 
 ## 🛠️ Technologies & Tools
+
 ### Programming Languages
 ### Frontend Development
 ### Backend Development
 ### Databases & ORM
 ### Development Tools & AI
+---
 
 ## 🚀 Featured Projects
 
@@ -48,6 +51,27 @@ An AI-powered learning assistant concept for Computer Science students in Ethiop
 
 ---
 
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=kebedegeleta942-bot&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=kebedegeleta942-bot\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true)" alt="Geleta's GitHub Stats" />
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kebedegeleta942-bot&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=kebedegeleta942-bot\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages" />
+\</p>
+
+## 🔥 Contribution Streak
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=kebedegeleta942-bot&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kebedegeleta942-bot\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
+
+## 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=kebedegeleta942-bot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1](https://github-profile-trophy.vercel.app/?username=kebedegeleta942-bot\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4\&row=1)" alt="GitHub Trophies" />
+\</p>
+
+---
+
 ## 🧠 What I'm Currently Focusing On
 
 - Building maintainable full-stack applications.
@@ -63,31 +87,11 @@ An AI-powered learning assistant concept for Computer Science students in Ethiop
 I'm interested in connecting with developers, collaborating on meaningful projects, learning from the open-source community, and exploring opportunities in software development and AI.
 
 - **GitHub:** [@kebedegeleta942-bot](https://github.com/kebedegeleta942-bot)
-- **LinkedIn:** https://www.linkedin.com/in/geleta-kebede-65b005352;
-- **Email:** kebedegeleta942\@gmail.com
+- **LinkedIn:** [Geleta Kebede](https://www.linkedin.com/in/geleta-kebede-65b005352/)
+- **Email:** [kebedegeleta942@gmail.com](mailto\:kebedegeleta942@gmail.com)
 
 ---
 
-<p align="center">
-  <i>"Learn continuously. Build thoughtfully. Solve problems that matter."</i>
-</p>
+\<p align="center">   \<i>"Learn continuously. Build thoughtfully. Solve problems that matter."\</i> \</p>
 
-<p align="center">
-  ⭐ If you find my projects interesting, feel free to explore my repositories and share your feedback. I'd love to hear your thoughts!
-</p>
-
-
-<!--
-**kebedegeleta942-bot/kebedegeleta942-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<p align="center">   ⭐ If you find my projects interesting, feel free to explore my repositories and share your feedback. I'd love to hear your thoughts! \</p>
