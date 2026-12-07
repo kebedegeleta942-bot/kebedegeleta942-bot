@@ -58,15 +58,6 @@ An AI-powered learning assistant concept for Computer Science students in Ethiop
 
 ---
 
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=kebedegeleta942-bot&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=kebedegeleta942-bot\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Geleta's GitHub statistics" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kebedegeleta942-bot&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kebedegeleta942-bot\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages" height="165" />
-\</p>
-
----
-
 ## 🤝 Let's Connect
 
 I'm interested in connecting with developers, collaborating on meaningful projects, learning from the open-source community, and exploring opportunities in software development and AI.
