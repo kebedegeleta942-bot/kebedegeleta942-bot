@@ -1,11 +1,7 @@
 # Hi, I'm Geleta Kebede 👋
 
 ### Computer Science & Engineering Student | Full-Stack Developer | AI Enthusiast
-
-\<p align="center">
-&#x20; \<img src="YOUR_EXISTING_PROFILE_IMAGE_URL" width="160" alt="Geleta Kebede" />
-\</p>
-
+<p align="center">   <img src="YOUR_EXISTING_PROFILE_IMAGE_URL" width="160" alt="Geleta Kebede" /> </p>
 I'm a Computer Science and Engineering student passionate about building practical software solutions that solve real-world problems. I enjoy developing full-stack web applications, designing backend systems, working with databases, and exploring how AI can make software more useful and accessible.
 
 My goal is to turn ideas into reliable, user-focused applications while continuously improving my skills in software engineering, algorithms, and system design.
