@@ -25,6 +25,7 @@ My goal is to turn ideas into reliable, user-focused applications while continuo
 
 ## 🚀 Featured Projects
 
+
 ### 🏙️ Adama City Digital Platform
 
 A digital platform project focused on modernizing access to city services and supporting more efficient civic service delivery.
@@ -58,28 +59,6 @@ Focus:AI integration, React, TypeScript, Node.js, and developer learning tools.
 - Improving backend architecture, API design, and database management.
 - Exploring practical AI integration in software applications.
 - Learning system design, software testing, and deployment practices.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kebedegeleta942-bot&show_icons=true&theme=tokyonight&hide_border=true" alt="Geleta's GitHub statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kebedegeleta942-bot&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" height="165" />
-</p>
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kebedegeleta942-bot&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
----
-
-## 🏆 GitHub Achievements
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kebedegeleta942-bot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
-</p>
 
 ---
 
